@@ -62,7 +62,6 @@ Reglas:
 | `2026.08.28.1` | Diales de la **relevancia por rango**: `render_range_entities` (2000), `render_range_objects` (1250) y `render_range_hysteresis_pct` (10). El cliente deja de recibir el sector entero |
 | `2026.08.28.2` | Se **enciende** `npc_combat_enabled` y el daño de todas las especies baja a **10**. Los 25-85 se calibraron contra un jugador al que no se podia perseguir; con la persecucion arreglada, la dificultad esta sin medir y 10 es el suelo plano desde el que calibrar |
 | `2026.09.03.1` | **Temporal**: el 1-1 se queda solo con la serie ACI; las nueve especies anteriores salen del reparto (siguen en el catálogo; el rollback devuelve sus cantidades) |
-| `2026.12.29.1` | El **Tábano-07** entra a `ship_catalog` (segunda nave de jugador) con números **provisionales**, copia de la Phoenix, en `LOW` y sin rol; nadie lo recibe por la migración. Requiere el cliente con `data/ships/tabano.json` |
 | `2026.09.02.6` | **ACI-05** (nombre temporal): decimocuarta especie del 1-1, ojo superior a proa (2100/1500, velocidad 280, 3 unidades), entre Skarn y Ferox (TTK 30 s). Stats provisionales |
 | `2026.09.02.5` | **ACI-04** (nombre temporal): decimotercera especie del 1-1, esfera blindada con tenazas (1800/1300, velocidad 250, 4 unidades), entre ACI-03 y Skarn (TTK 25,8 s). Stats provisionales |
 | `2026.09.02.4` | **ACI-03** (nombre temporal): duodécima especie del 1-1, media luna rápida (1500/1100, velocidad 340, 4 unidades), entre Vexor y Skarn (TTK 21,7 s). Stats provisionales |
@@ -70,6 +69,8 @@ Reglas:
 | `2026.09.02.2` | Renombre TEMPORAL `drony` → `aci-01` (code, especie y nombre visible) hasta decidir el nombre definitivo; va con `data/npcs/aci-01.json` y `assets/npcs/aci-01.glb` del cliente |
 | `2026.09.02.1` | **Drony**: décima especie del 1-1 (mecánica, 900/600, velocidad 320, 6 unidades). Entra en la escalera entre Vex y Gravit (TTK 12,5 s). Stats provisionales, calibrados por la escalera, no en vivo |
 | `2026.09.01.1` | `player_ship_state.pos_x/pos_y` pasan a **INT con signo**: la zona radiactiva vive mas alla del limite por los cuatro lados y por el lado del 0 eso es negativo. Va de la mano del protocolo (`sint`) — game server, cliente y esta migracion se despliegan **juntos** |
+| `2026.12.29.2` | **Tábano-07**: decimoquinta especie y tope del 1-1 (2400/1800, 35 s de TTK), caza rápido (360), carroñero, 3 en el mapa. Números **provisionales** por escalera. La `2026.12.29.1`, que lo metía por error en `ship_catalog` como nave de jugador, se retiró sin llegar a producción. **Trampa:** `migrate.ps1` pasa el SQL por PowerShell 5.1, que lo lee como ANSI: una tilde en un dato llega rota («TÃ¡bano»); el nombre va en hexadecimal (`_utf8mb4 x'…'`) |
+| `2026.12.29.3` | **Temporal**: el 1-1 se queda solo con el Tábano-07 (3 en el mapa); la serie ACI sale del reparto (sigue en el catálogo; el rollback devuelve sus cantidades, 6/5/4/4/3) |
 
 Correr una versión contra el MySQL de dev:
 
