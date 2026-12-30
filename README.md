@@ -74,6 +74,7 @@ Reglas:
 | `2026.12.29.4` | **Temporal**: los Tábanos del 1-1 suben de 3 a **20**. Y su velocidad baja de 360 a **300**: a 360 la Phoenix (320) no los alcanzaba y el autotest fallaba la caza («no logró ponerse a tiro en 45 s») |
 | `2026.12.29.5` | **Erizo-08**: decimosexta especie, NPC orgánico por código. 3600/1200 (40 s de TTK, el peldaño tras el Tábano), lento (180), carroñero, **6** en el 1-1 junto a los 20 Tábanos. Números **provisionales** por escalera |
 | `2026.12.30.1` | **Falce-09**: decimoséptima especie, NPC bilateral por código. 3800/1600 (45 s de TTK, el peldaño tras el Erizo), velocidad 260, no agresivo, **4** en el 1-1 junto a los 20 Tábanos y los 6 Erizos. Números **provisionales** por escalera |
+| `2026.12.30.2` | **Bastión-10**: decimoctava especie, NPC mecánico por código. 3200/2800 (50 s de TTK, el peldaño tras el Falce), el más lento (140), no agresivo, **3** en el 1-1 junto a los 20 Tábanos, 6 Erizos y 4 Falces. Números **provisionales** por escalera |
 
 Correr una versión contra el MySQL de dev:
 
