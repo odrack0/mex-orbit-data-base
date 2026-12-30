@@ -72,6 +72,7 @@ Reglas:
 | `2026.12.29.2` | **Tábano-07**: decimoquinta especie y tope del 1-1 (2400/1800, 35 s de TTK), caza rápido (360), carroñero, 3 en el mapa. Números **provisionales** por escalera. La `2026.12.29.1`, que lo metía por error en `ship_catalog` como nave de jugador, se retiró sin llegar a producción. **Trampa:** `migrate.ps1` pasa el SQL por PowerShell 5.1, que lo lee como ANSI: una tilde en un dato llega rota («TÃ¡bano»); el nombre va en hexadecimal (`_utf8mb4 x'…'`) |
 | `2026.12.29.3` | **Temporal**: el 1-1 se queda solo con el Tábano-07 (3 en el mapa); la serie ACI sale del reparto (sigue en el catálogo; el rollback devuelve sus cantidades, 6/5/4/4/3) |
 | `2026.12.29.4` | **Temporal**: los Tábanos del 1-1 suben de 3 a **20**. Y su velocidad baja de 360 a **300**: a 360 la Phoenix (320) no los alcanzaba y el autotest fallaba la caza («no logró ponerse a tiro en 45 s») |
+| `2026.12.29.5` | **Erizo-08**: decimosexta especie, NPC orgánico por código. 3600/1200 (40 s de TTK, el peldaño tras el Tábano), lento (180), carroñero, **6** en el 1-1 junto a los 20 Tábanos. Números **provisionales** por escalera |
 
 Correr una versión contra el MySQL de dev:
 
