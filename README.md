@@ -80,6 +80,7 @@ Reglas:
 | `2026.12.30.5` | **Tríada-13**: vigesimoprimera especie, NPC de simetría triple por código. 4300/3500 (65 s de TTK, el peldaño tras el Abisal), velocidad 200, daño 22, no agresivo, **3** en el 1-1 junto a los 20 Tábanos, 6 Erizos, 4 Falces, 3 Bastiones, 3 Tenazas y 3 Abisales. Números **provisionales** por escalera |
 | `2026.12.31.1` | **Anémona-14**: vigesimosegunda especie, NPC orgánico radial por código. 4400/4000 (70 s de TTK, el peldaño tras la Tríada), velocidad 180, daño 24, no agresiva, **3** en el 1-1 junto a los 20 Tábanos, 6 Erizos, 4 Falces, 3 Bastiones, 3 Tenazas, 3 Abisales y 3 Tríadas. Números **provisionales** por escalera |
 | `2026.12.31.2` | **Prisma-15**: vigesimotercera especie, NPC mineral por código. 4000/5000 (75 s de TTK, el peldaño tras la Anémona; el único con más escudo que casco), velocidad 190, daño 26, no agresivo, **3** en el 1-1 junto a las otras ocho especies por código. Números **provisionales** por escalera |
+| `2026.12.31.3` | **Geoda-16**: vigesimocuarta especie, NPC mineral por código. 5600/4000 (80 s de TTK, el peldaño tras el Prisma; más casco que escudo), velocidad 170, daño 28, no agresivo, **3** en el 1-1 junto a las otras nueve especies por código. Números **provisionales** por escalera |
 
 Correr una versión contra el MySQL de dev:
 
