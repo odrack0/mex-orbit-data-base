@@ -82,6 +82,7 @@ Reglas:
 | `2026.12.31.2` | **Prisma-15**: vigesimotercera especie, NPC mineral por código. 4000/5000 (75 s de TTK, el peldaño tras la Anémona; el único con más escudo que casco), velocidad 190, daño 26, no agresivo, **3** en el 1-1 junto a las otras ocho especies por código. Números **provisionales** por escalera |
 | `2026.12.31.3` | **Geoda-16**: vigesimocuarta especie, NPC mineral por código. 5600/4000 (80 s de TTK, el peldaño tras el Prisma; más casco que escudo), velocidad 170, daño 28, no agresivo, **3** en el 1-1 junto a las otras nueve especies por código. Números **provisionales** por escalera |
 | `2026.12.31.4` | **Égida-17**: vigesimoquinta especie, NPC mecánico por código. 4600/5600 (85 s de TTK, el peldaño tras la Geoda; más escudo que casco), velocidad 200, daño 30, no agresiva, **3** en el 1-1 junto a las otras diez especies por código. Números **provisionales** por escalera |
+| `2026.12.31.5` | **Monolito-18**: vigesimosexta especie, NPC mecánico por código. 7000/3800 (90 s de TTK, el peldaño tras la Égida; mucho más casco que escudo), velocidad 120 (el más lento), daño 32, no agresivo, **2** en el 1-1 junto a las otras once especies por código. Las Égidas son sus protectoras por diseño, pero la migración **no** las ata (sin escolta). Números **provisionales** por escalera |
 
 Correr una versión contra el MySQL de dev:
 
