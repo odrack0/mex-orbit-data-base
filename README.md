@@ -76,6 +76,7 @@ Reglas:
 | `2026.12.30.1` | **Falce-09**: decimoséptima especie, NPC bilateral por código. 3800/1600 (45 s de TTK, el peldaño tras el Erizo), velocidad 260, no agresivo, **4** en el 1-1 junto a los 20 Tábanos y los 6 Erizos. Números **provisionales** por escalera |
 | `2026.12.30.2` | **Bastión-10**: decimoctava especie, NPC mecánico por código. 3200/2800 (50 s de TTK, el peldaño tras el Falce), el más lento (140), no agresivo, **3** en el 1-1 junto a los 20 Tábanos, 6 Erizos y 4 Falces. Números **provisionales** por escalera |
 | `2026.12.30.3` | **Tenaza-11**: decimonovena especie, NPC mecánico bilateral por código. 3900/2700 (55 s de TTK, el peldaño tras el Bastión), velocidad 220, daño 18, no agresivo, **3** en el 1-1 junto a los 20 Tábanos, 6 Erizos, 4 Falces y 3 Bastiones. Números **provisionales** por escalera |
+| `2026.12.30.4` | **Abisal-12**: vigésima especie, NPC mixto (bicho en coraza) por código. 4200/3000 (60 s de TTK, el peldaño tras el Tenaza), velocidad 240, daño 20, no agresivo, **3** en el 1-1 junto a los 20 Tábanos, 6 Erizos, 4 Falces, 3 Bastiones y 3 Tenazas. Números **provisionales** por escalera |
 
 Correr una versión contra el MySQL de dev:
 
