@@ -83,6 +83,7 @@ Reglas:
 | `2026.12.31.3` | **Geoda-16**: vigesimocuarta especie, NPC mineral por código. 5600/4000 (80 s de TTK, el peldaño tras el Prisma; más casco que escudo), velocidad 170, daño 28, no agresivo, **3** en el 1-1 junto a las otras nueve especies por código. Números **provisionales** por escalera |
 | `2026.12.31.4` | **Égida-17**: vigesimoquinta especie, NPC mecánico por código. 4600/5600 (85 s de TTK, el peldaño tras la Geoda; más escudo que casco), velocidad 200, daño 30, no agresiva, **3** en el 1-1 junto a las otras diez especies por código. Números **provisionales** por escalera |
 | `2026.12.31.5` | **Monolito-18**: vigesimosexta especie, NPC mecánico por código. 7000/3800 (90 s de TTK, el peldaño tras la Égida; mucho más casco que escudo), velocidad 120 (el más lento), daño 32, no agresivo, **2** en el 1-1 junto a las otras once especies por código. Las Égidas son sus protectoras por diseño, pero la migración **no** las ata (sin escolta). Números **provisionales** por escalera |
+| `2026.12.31.6` | **Retiro de las catorce especies anteriores** (vex, vexor, skarn, ferox, skarnox, gravit, mordax, gravon, vorax, aci-01…aci-05): fuera de `npc_catalog`. No tenían apariciones en ningún mapa. Quedan las doce hechas por código. Sus modelos y fichas viven solo en `mex-orbit-art`. El rollback las repone con sus ids y números |
 
 Correr una versión contra el MySQL de dev:
 
