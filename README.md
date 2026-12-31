@@ -85,6 +85,7 @@ Reglas:
 | `2026.12.31.5` | **Monolito-18**: vigesimosexta especie, NPC mecánico por código. 7000/3800 (90 s de TTK, el peldaño tras la Égida; mucho más casco que escudo), velocidad 120 (el más lento), daño 32, no agresivo, **2** en el 1-1 junto a las otras once especies por código. Las Égidas son sus protectoras por diseño, pero la migración **no** las ata (sin escolta). Números **provisionales** por escalera |
 | `2026.12.31.6` | **Retiro de las catorce especies anteriores** (vex, vexor, skarn, ferox, skarnox, gravit, mordax, gravon, vorax, aci-01…aci-05): fuera de `npc_catalog`. No tenían apariciones en ningún mapa. Quedan las doce hechas por código. Sus modelos y fichas viven solo en `mex-orbit-art`. El rollback las repone con sus ids y números |
 | `2026.12.31.7` | **Nimbo-03**: segunda nave de `ship_catalog`, la primera hecha por código. Mismos números que la Phoenix (4000 / 0 / 320, 1 láser, 1 generador, 1 extra, bodega 300), **provisionales**. La migración solo la mete en el catálogo; no se la da a nadie |
+| `2026.12.31.8` | **Manta-04**, una nave con tres diseños: entran como TRES naves de `ship_catalog` (`manta`, `manta_fuego`, `manta_polar`) porque el juego no tiene sistema de diseños; **provisional**, cómo se elige el diseño está por decidir. Mismos números que la Phoenix (4000 / 0 / 320, 1 láser, 1 generador, 1 extra, bodega 300), también provisionales. La migración solo las mete en el catálogo; no se las da a nadie |
 
 Correr una versión contra el MySQL de dev:
 
